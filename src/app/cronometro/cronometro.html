@@ -1,0 +1,20 @@
+<div class="pagina">
+
+  <h1 class="titulo-principal">TRABAJO CON OBSERVABLE FRIO</h1>
+  <h2 class="subtitulo">new Observable&lt;&gt;</h2>
+
+  <div class="cronometro-contenedor">
+    <p class="cronometro-label">Mi cronómetro observable</p>
+
+    <!-- Muestra MM:SS -->
+    <div class="display-tiempo">
+      <span>{{ minutos }}:{{ segundos }}</span>
+    </div>
+
+    <div class="botones">
+      <button class="btn" (click)="empezar()">empezar</button>
+      <button class="btn" (click)="reiniciar()">reiniciar</button>
+    </div>
+  </div>
+
+</div>
